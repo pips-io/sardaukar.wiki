@@ -1,13 +1,3 @@
-# CHOAM
-Controlling economical affairs across the cosmos... also a lesser known small **node/express** app for no fuss UI developers and fast prototyping.
-
-- Node.js with Express.js
-- Gulp
-  - stylus using nib,
-  - js that concatenates and minifies
-- Livereload
-- Handlebars and partials
-
 ## Steps to create
 
 ### Express
